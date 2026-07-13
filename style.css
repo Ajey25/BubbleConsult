@@ -872,6 +872,14 @@ textarea {
   .blog-card h4 {
     font-size: 0.7rem;
   }
+  /* .blog-container {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .blog-container div {
+    width: 90%;
+  } */
   .subscribe {
     flex-direction: column;
     align-items: center;
