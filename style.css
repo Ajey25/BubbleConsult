@@ -5,6 +5,14 @@
 html {
   scroll-behavior: smooth;
 }
+#services,
+#aboutus,
+#blog,
+#shop,
+#pages,
+#contact {
+  scroll-margin-top: 6rem;
+}
 body {
   background-color: #dcf2f5;
   color: #555;
@@ -17,7 +25,7 @@ body {
   z-index: 1000;
   display: flex;
   justify-content: space-between;
-  align-items: center; /* Align vertically */
+  align-items: center;
   padding-left: 2rem;
   box-shadow:
     0 4px 6px -1px rgba(0, 0, 0, 0.1),
@@ -128,6 +136,14 @@ body {
   background: #2868b6;
   color: white;
   border: none;
+}
+
+.contact-link,
+.contact-link:visited,
+.contact-link:hover,
+.contact-link:active {
+  color: white;
+  text-decoration: none;
 }
 
 .know-btn {
