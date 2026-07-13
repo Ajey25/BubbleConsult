@@ -72,17 +72,21 @@ form.addEventListener("submit", function (e) {
   form.reset();
 });
 
-const subscribeBtn = document.getElementById("subscribeBtn");
+const subscribeForm = document.getElementById("subscribeForm");
 
-subscribeBtn.addEventListener("click", function () {
-  const email = document.getElementById("subscribeEmail").value.trim();
+subscribeForm.addEventListener("submit", function (e) {
+  e.preventDefault();
 
-  if (email === "") {
-    alert("Please enter your email address.");
+  const emailInput = document.getElementById("subscribeEmail");
+
+  if (!emailInput.checkValidity()) {
+    emailInput.reportValidity(); // Shows browser validation message
     return;
   }
 
-  alert(`Thank you for subscribing!\n\nWe'll keep you updated at:\n${email}`);
+  alert(
+    `Thank you for subscribing!\n\nWe'll keep you updated at:\n${emailInput.value}`,
+  );
 
-  document.getElementById("subscribeEmail").value = "";
+  subscribeForm.reset();
 });

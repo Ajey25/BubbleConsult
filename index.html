@@ -45,7 +45,14 @@
 
           <div class="hero-buttons">
             <button class="quote-btn">Get Quote</button>
-            <button class="contact-btn">Contact us</button>
+            <button class="contact-btn">
+              <a
+                style="text-decoration: none"
+                href="#contact"
+                class="contact-btn"
+                >Contact us</a
+              >
+            </button>
           </div>
         </div>
       </div>
@@ -146,7 +153,7 @@
         </div>
       </div>
     </section>
-    <section class="contact">
+    <section class="contact" id="contact">
       <form id="contactForm">
         <h2>Contact Us</h2>
         <h3>Drop your contact details</h3>
@@ -161,7 +168,15 @@
             />
             <span>+1</span>
           </div>
-          <input type="text" placeholder="***********" required />
+          <input
+            type="text"
+            placeholder="***********"
+            pattern="[0-9]{10}"
+            minlength="10"
+            maxlength="10"
+            title="Please enter a valid 10-digit mobile number"
+            required
+          />
         </div>
 
         <div>
@@ -274,16 +289,17 @@
       <div class="newsletter">
         <img src="/images/image (10).png" alt="logo" />
         <p>Join our newsletter to stay up to date on features and releases.</p>
-
-        <div class="subscribe">
-          <input
-            type="email"
-            id="subscribeEmail"
-            placeholder="Enter your email"
-          />
-          <button id="subscribeBtn">Subscribe</button>
-        </div>
-
+        <form id="subscribeForm">
+          <div class="subscribe">
+            <input
+              type="email"
+              id="subscribeEmail"
+              placeholder="Enter your email"
+              required
+            />
+            <button id="subscribeBtn">Subscribe</button>
+          </div>
+        </form>
         <p class="policy">
           By subscribing you agree with our
           <a href="#">Privacy Policy</a> and provide consent to receive updates
